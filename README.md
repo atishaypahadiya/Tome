@@ -2,7 +2,7 @@
 
 Codebase scanner and visualizer. Walk a directory, resolve imports, analyze git
 history, and render the result as an interactive force-directed graph in your
-browser — all from one command.
+browser, all from one command.
 
 ## Install
 
